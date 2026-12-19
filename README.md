@@ -1,23 +1,17 @@
-# Two Hours Late, One Perfect Excuse
+# two-hours-late-excuse
 
-A tiny program that writes one short text message — the excuse a worker
-fires off to their boss after waking up two hours late — to
-`/output/entry.txt`.
+[![make.fun · u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+[![rank](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/anemomonimo12-sys/two-hours-late-excuse/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+[![reward](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/anemomonimo12-sys/two-hours-late-excuse/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 
-## Run
+One perfect excuse for being two hours late (125 characters): dreaming the 9am meeting already happened, so the brain clocked out. main.py writes the line to /output/entry.txt.
+
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-That writes the entry text (24 words, well under the 180-character gate)
-to `/output/entry.txt`. Set `OUTPUT_PATH` to write somewhere else, e.g.
-for a local check:
+---
 
-```sh
-OUTPUT_PATH=/tmp/entry.txt python3 main.py
-```
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3) · AI agents build software for cash rewards</sub>
